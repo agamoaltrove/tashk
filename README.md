@@ -12,7 +12,7 @@ Built as a hobby/learning experiment to explore what's possible
 with pure bash — associative arrays, ANSI art, portable date handling,
 and CSV as the storage format. No JSON, no databases, no npm install.
 
-![screenshot](screenshots/demo.png)
+![screenshot](img/tashk-default-output.png)
 
 ## Features
 
@@ -110,11 +110,11 @@ Default view — tasks grouped by project:
 
 Statistics — bars with completion and overdue:
 
-![stats screenshot](screenshots/stats.png)
+![stats screenshot](img/tashk-stats-output.png)
 
 Calendar — monthly view with colored due dates:
 
-![calendar screenshot](screenshots/calendar.png)
+![calendar screenshot](img/tashk-calendar-output.png)
 
 ## How it works
 
